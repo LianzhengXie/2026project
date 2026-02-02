@@ -1,0 +1,7 @@
+# 只推送 antDesign/ 和 userCenter/，忽略其他
+鱼皮/
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+*.log
